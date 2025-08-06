@@ -1,0 +1,33 @@
+{
+  "name": "@ilmversity/widgets-module",
+  "version": "1.0.0",
+  "description": "Widget components module for Ilmversity portal",
+  "main": "index.ts",
+  "types": "index.ts",
+  "scripts": {
+    "build": "echo 'Build script for widgets module'",
+    "test": "echo 'Test script for widgets module'"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-router": "^7.6.0",
+    "react-apexcharts": "1.7.0",
+    "apexcharts": "4.7.0",
+    "chart.js": "4.4.9",
+    "react-apexcharts": "1.7.0"
+  },
+  "peerDependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "keywords": [
+    "react",
+    "widgets",
+    "charts",
+    "statistics",
+    "tables",
+    "ilmversity"
+  ],
+  "author": "Ilmversity Team",
+  "license": "MIT"
+} 
